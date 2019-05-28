@@ -2,7 +2,7 @@
 There are few examples below that show how bap can find bugs in real applications.
 And it's always great to find a bug and to prove its existence by analyzing a real
 code.
-Let's take a look at the plain old `echo` statically built from the coreutils sources.
+Let's take a look at the plain old `echo` that we built from the coreutils sources.
 
 ### Null pointer dereference
 Launch bap as following:
